@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 800px;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+}
+
+h1 {
+  color: #ff9a8b;
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+#chat-box {
+  flex: 1;
+  overflow-y: auto;
+  margin-bottom: 20px;
+  padding: 10px;
+}
+
+.message {
+  margin-bottom: 15px;
+  padding: 12px 18px;
+  border-radius: 18px;
+  max-width: 80%;
+  line-height: 1.5;
+}
+
+.user-message {
+  background: #ffb6b9;
+  color: #fff;
+  margin-left: auto;
+  text-align: right;
+}
+
+.ai-message {
+  background: #f0f0f0;
+  color: #333;
+}
+
+.input-area {
+  display: flex;
+  gap: 10px;
+}
+
+#user-input {
+  flex: 1;
+  padding: 12px 18px;
+  border: 2px solid #ffd3b6;
+  border-radius: 25px;
+  font-size: 16px;
+  outline: none;
+}
+
+#user-input:focus {
+  border-color: #ffaaa5;
+}
+
+#send-btn {
+  padding: 12px 30px;
+  background: #ff9a8b;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+#send-btn:hover {
+  background: #ff8177;
+}
+
+#send-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 20px;
+    height: 95vh;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .message {
+    max-width: 90%;
+  }
+}
